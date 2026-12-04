@@ -47,6 +47,7 @@ __Tools__ contains services, apps, references, and specific tools that help lear
 - [Dropbox]()
 
 ### Flash Cards
+- [AI Flashcard Maker](https://www.ai-flashcard.com/) - _Free tier, paid upgrades_ __Web__ - Turns notes, PDFs, and pasted text into editable question-answer flashcards you can shuffle and export.
 - [Quizlet](https://quizlet.com/) - _Free, paid upgrades_ __Web, iOS__ - Flash cards with games and spaced repetition learning.
 
 ### Office Suites
